@@ -1,4 +1,4 @@
-Stateful Game 的 SDK 本身很简单，复杂的是思路与概念。下面会分成概念与用法两个角度来说明 Stateful Game。这是一个面向内部的文档，因为 wiki 并不是一个适合讨论的地方，因此先发在这里。
+Stateful Game 的 SDK 本身很简单，复杂的是思路与概念。下面会分成概念与用法两个角度来说明 Stateful Game 要解决的问题。
 
 ## 概念
 
